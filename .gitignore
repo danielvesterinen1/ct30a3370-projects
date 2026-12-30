@@ -1,7 +1,0 @@
-reverse
-reverse-*
-*.o
-*.dSYM/
-__pycache__/
-.DS_Store
-output.txt
